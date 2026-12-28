@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Blink Labs | Leios contributions</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">BLINK LABS · OPEN SOURCE</div>
+        <h1>Contributions to Leios</h1>
+      </header>
+      <p class="intro">Explore Blink Labs’ public Leios work across protocol libraries, node implementation, cross-client testing, deployment tooling and standards.</p>
+      <div class="stats" id="stats" aria-live="polite">
+      </div>
+      <section class="panel">
+        <h2>How the work fits together</h2>
+        <p class="muted">Select a component to see its pull requests. The central node is Dingo; supporting projects implement protocol primitives, provide testing, deploy the node and expose its activity.</p>
+        <div class="map" id="map">
+        </div>
+        <p class="mapnote">Dingo uses <a href="https://github.com/blinklabs-io/dingo/blob/main/go.mod">gOuroboros</a> directly. Other connections show project roles in development, testing and deployment.</p>
+      </section>
+      <section class="panel">
+        <h2>Selected contributions and why they matter</h2>
+        <div class="feature-grid" id="features">
+        </div>
+      </section>
+      <section class="panel" id="upstream">
+        <h2>Upstream research, testing and standards</h2>
+        <p class="muted"><span id="upstream-merged">26</span> merged PRs directly in Ouroboros Leios. Additional upstream research, issue reports and standards work are listed here separately from the PR total.</p>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>LeiosDB storage benchmarks</h3>
+            <p>Published measurements of Dingo and Haskell storage paths on shared development hosts. The follow-up reran the revised Haskell layout on two systems; all 12 runs completed. These are reported development measurements, not a production performance ranking.</p>
+            <div class="link"><a href="https://github.com/input-output-hk/ouroboros-leios/issues/1103#issuecomment-6256473525">Initial measurements</a> · <a href="https://github.com/input-output-hk/ouroboros-leios/issues/1103#issuecomment-6272902691">Follow-up measurements</a>
+            </div>
+          </article>
+          <article class="feature">
+            <h3>Leios test design and assertions</h3>
+            <p>Documented test topologies, safety and chain-progress assertions, transaction throughput metrics and the process of validating Antithesis integration.</p>
+            <div class="link"><a href="https://github.com/input-output-hk/ouroboros-leios/issues/617#issuecomment-4042692365">Issue #617</a> · <a href="https://github.com/input-output-hk/ouroboros-leios/issues/617#issuecomment-4099325650">Follow-up</a>
+            </div>
+          </article>
+          <article class="feature">
+            <h3>Upstream issues and reviews</h3>
+            <p>Opened reports for ARM64 binaries, a test CLI update and expired Antithesis credentials. Also approved two upstream demo/container changes.</p>
+            <div class="link"><a href="https://github.com/input-output-hk/ouroboros-leios/issues/960">ARM64 #960</a> · <a href="https://github.com/input-output-hk/ouroboros-leios/issues/944">CLI #944</a> · <a href="https://github.com/input-output-hk/ouroboros-leios/issues/1112">Credentials #1112</a> · <a href="https://github.com/input-output-hk/ouroboros-leios/pull/936#pullrequestreview-4462056097">Review #936</a> · <a href="https://github.com/input-output-hk/ouroboros-leios/pull/832#pullrequestreview-3988455520">Review #832</a>
+            </div>
+          </article>
+          <article class="feature">
+            <h3>CIP-0164: node-to-client behavior</h3>
+            <p>Contributed a merged Clients section to the Leios specification drafting repository. It addresses downstream impact and requirements for clients that rely on LocalChainSync without adopting the new mini-protocols.</p>
+            <div class="link"><a href="https://github.com/cardano-scaling/CIPs/pull/25">Merged draft PR #25</a> · <a href="https://github.com/cardano-foundation/CIPs/pull/1078#issuecomment-3433321670">Upstream discussion</a>
+            </div>
+          </article>
+          <article class="feature">
+            <h3>CIP-0164: protocol design review</h3>
+            <p>Reviewed design complexity and challenged how endorser blocks and transactions would be distributed to node-to-client ChainSync consumers, from a full-node implementor perspective.</p>
+            <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1078#pullrequestreview-3231865962">Design review</a> · <a href="https://github.com/cardano-foundation/CIPs/pull/1078#issuecomment-3304515280">ChainSync discussion</a>
+            </div>
+          </article>
+          <article class="feature">
+            <h3>CIP-0164: implementor feedback</h3>
+            <p>Raised questions about endorser-block transaction sizing, vote equivocation and TxSubmission hash compatibility. Later reported implementing the revised protocol and asked about version compatibility on Musashi.</p>
+            <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1078#discussion_r2337724657">Original inline review</a> · <a href="https://github.com/cardano-foundation/CIPs/pull/1167#issuecomment-4624144961">Protocol refinement #1167</a> · <a href="https://github.com/cardano-foundation/CIPs/pull/1296#issuecomment-6369129159">Consistency fixes #1296</a>
+            </div>
+          </article>
+        </div>
+        <details class="related-standards">
+          <summary>Other verified CIP contributions and protocol discussions</summary>
+          <p class="muted">Related protocol and implementation work, not counted as Leios PRs.</p>
+          <div class="feature-grid">
+            <article class="feature">
+              <h3>CIP-0203 · Dingo producer identifier</h3>
+              <p>Merged scheme-zero ID 69 registration and associated issue.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1340">Source</a>
+              </div>
+            </article>
+            <article class="feature">
+              <h3>CIP-0137 · Message Submission</h3>
+              <p>Merged Blink Labs implementor registration, with gOuroboros primitives and Dingo implementation described.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1152">Source</a>
+              </div>
+            </article>
+            <article class="feature">
+              <h3>CIP-0203 · Identifier registry discussion</h3>
+              <p>Corrected the Bean name for identifier 67.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1276#issuecomment-5979903313">Source</a>
+              </div>
+            </article>
+            <article class="feature">
+              <h3>CIP-0202 · Observability proposal</h3>
+              <p>Raised interoperability, implementation burden and security concerns about optional node-to-node observability.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1275#issuecomment-6191191480">Source</a>
+              </div>
+            </article>
+            <article class="feature">
+              <h3>CPS-0036 · Block producer signalling</h3>
+              <p>Distinguished Dingo support for producer signalling from objections to network observability.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1260#issuecomment-6604767304">Source</a>
+              </div>
+            </article>
+            <article class="feature">
+              <h3>Design document category</h3>
+              <p>Argued for useful implementation-neutral standards rather than reference-client design requirements.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/issues/1145#issuecomment-3996752364">Source</a>
+              </div>
+            </article>
+            <article class="feature">
+              <h3>CIP-0174 · Plutus script caching</h3>
+              <p>Explained Dingo’s existing caching and challenged prescribing a specific internal implementation.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/1031#issuecomment-3996671159">Source</a>
+              </div>
+            </article>
+            <article class="feature">
+              <h3>Epoch boundary blocks</h3>
+              <p>Discussed ChainSync tag consistency and verification risks for static EBB mappings.</p>
+              <div class="link"><a href="https://github.com/cardano-foundation/CIPs/pull/974#issuecomment-2624936890">Source</a>
+              </div>
+            </article>
+          </div>
+        </details>
+      </section>
+      <section class="panel" id="pulls">
+        <h2>Pull requests</h2>
+        <p class="muted">Expand a repository to see its pull requests.</p>
+        <div class="filters">
+          <label class="search">Search title or PR number<input id="search" placeholder="e.g. vote, forge, 8241">
+          </label>
+          <label>Scope<select id="scope"><option value="leios">Leios title matches + upstream work</option><option value="all">Include related Dijkstra PRs</option><option value="dijkstra">Dijkstra-only title matches</option></select>
+          </label>
+          <label>Project<select id="repo"><option value="">All projects</option></select>
+          </label>
+          <label>Status<select id="state"><option value="">All states</option><option>merged</option><option>open</option><option>draft</option><option>closed</option></select>
+          </label>
+          <label>Contributor<select id="author"><option value="">All contributors</option></select>
+          </label>
+        </div>
+        <p class="secondary" id="result" aria-live="polite">
+        </p>
+        <div id="list">
+        </div>
+      </section>
+      <section class="panel foot">
+        <h2>Sources and methodology</h2>
+        <p>GitHub snapshot, <span id="snapshot-long">December 28, 2026</span>. Counts include Leios-titled Blink Labs PRs and direct upstream PRs by Blink Labs contributors. Dijkstra-related PRs, research and CIP work are shown separately.</p>
+        <p><a href="https://github.com/search?q=org%3Ablinklabs-io+is%3Apr+Leios+in%3Atitle&type=pullrequests">Leios search</a> · <a href="https://github.com/search?q=org%3Ablinklabs-io+is%3Apr+Dijkstra+in%3Atitle&type=pullrequests">Dijkstra search</a> · <a href="https://github.com/blinklabs-io">Blink Labs public GitHub</a> · <a href="https://github.com/input-output-hk/ouroboros-leios">Upstream Ouroboros Leios</a> · <a href="https://github.com/cardano-foundation/CIPs">Cardano CIPs</a> · <a href="https://sundaeswap-finance.github.io/leios/contributions/">Inspired by Sundae's contributions map</a>
+        </p>
+      </section>
+    </main>
+    <script src="./data.js">
+    </script>
+    <script src="./content.js">
+    </script>
+    <script src="./app.js">
+    </script>
+  </body>
+</html>
