@@ -2,6 +2,8 @@
 
 A static, source-linked snapshot of public Leios engineering, upstream work and standards contributions.
 
+[View the live site](https://musik-c.github.io/blink-labs-leios-contributions/).
+
 ## Local preview
 
 From this directory:
@@ -39,6 +41,6 @@ Requires Node.js and an authenticated GitHub CLI (`gh`). The check mode compares
 - Search completeness, page sizes, states and previously tracked records are validated. A failed or incomplete refresh leaves the previous snapshot intact. If a PR is missing, review its source before removing it.
 - New PRs get title, link, author, dates and status. Editorial claims are reviewed separately.
 
-The daily GitHub Action runs at 14:37 UTC, with manual dispatch available. It runs the tests and commits only the generated data file when changed. It is inactive until pushed to the default branch. GitHub Pages deployment is not configured yet; the production deployment must publish the refreshed snapshot as well.
+The GitHub Action runs daily at 14:37 UTC, on pushes to `main`, and through manual dispatch. It validates the snapshot and commits only the generated data file when changed. The same run packages the five static site files and deploys them directly to GitHub Pages; a bot commit alone does not trigger a separate Pages build. A failed refresh or test leaves the last successful deployment intact.
 
 See [AGENTS.md](AGENTS.md) for maintainers' working and validation guidance.

@@ -8,7 +8,7 @@ Keep the site static and dependency-free. Use the existing visual design unless 
 - `data.js` is generated public PR metadata. Do not hand-edit it to improve counts or add claims.
 - `content.js` contains editorial project descriptions, selected contributions and retained PR summaries. Cite primary GitHub evidence when changing those claims.
 - `scripts/refresh-data.mjs` queries public GitHub metadata with `gh`, paginates, deduplicates and validates it before replacing the last good snapshot. Keep Dijkstra-only work separate from the primary Leios total.
-- `.github/workflows/refresh-data.yml` runs the same script on a daily schedule after the workflow is pushed. It updates only the generated data.
+- `.github/workflows/refresh-data.yml` runs the same script daily, on pushes to `main` and on manual dispatch. The refresh commits only generated data; the same workflow deploys the checked static files to GitHub Pages.
 
 ## Validation
 
