@@ -7,9 +7,9 @@ window.LEIOS_DATA = {
       "number": 8393,
       "title": "perf(forging): avoid Dijkstra execution-unit allocations",
       "url": "https://github.com/blinklabs-io/dingo/pull/8393",
-      "state": "open",
+      "state": "merged",
       "date": "2026-12-28",
-      "merged": "",
+      "merged": "2026-12-28",
       "scope": "dijkstra"
     },
     {
@@ -32,6 +32,17 @@ window.LEIOS_DATA = {
       "state": "merged",
       "date": "2026-12-28",
       "merged": "2026-12-28",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/gouroboros",
+      "author": "wolf31o2",
+      "number": 3694,
+      "title": "fix(dijkstra): reject indefinite-length byte strings",
+      "url": "https://github.com/blinklabs-io/gouroboros/pull/3694",
+      "state": "open",
+      "date": "2026-12-28",
+      "merged": "",
       "scope": "dijkstra"
     },
     {
