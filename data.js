@@ -1,6 +1,149 @@
 window.LEIOS_DATA = {
-  "snapshotDate": "2026-12-28",
+  "snapshotDate": "2026-12-29",
   "items": [
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8494,
+      "title": "fix(ledgerstate): parse a pool's registered Leios key from pool state",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8494",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8484,
+      "title": "fix(ledgerstate): decode active Leios snapshot keys",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8484",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8472,
+      "title": "perf(forging): coalesce Leios preparation wakeups",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8472",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8468,
+      "title": "perf(forging): share prepared Leios selection storage",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8468",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8466,
+      "title": "perf(forging): omit unused Dijkstra component buffers",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8466",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8463,
+      "title": "perf(forging): fast path canonical Dijkstra validity",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8463",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8461,
+      "title": "perf(utxoref): skip inert Dijkstra ledger effect levels",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8461",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8436,
+      "title": "fix(ledgerstate): read Mithril snapshots from the Dijkstra-era ledger",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8436",
+      "state": "merged",
+      "date": "2026-12-29",
+      "merged": "2026-12-29",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/gouroboros",
+      "author": "wolf31o2",
+      "number": 3707,
+      "title": "perf(ledger): avoid intermediate Dijkstra output slices",
+      "url": "https://github.com/blinklabs-io/gouroboros/pull/3707",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/gouroboros",
+      "author": "wolf31o2",
+      "number": 3705,
+      "title": "perf(ledger): avoid copying multi-input Dijkstra consumption",
+      "url": "https://github.com/blinklabs-io/gouroboros/pull/3705",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/gouroboros",
+      "author": "wolf31o2",
+      "number": 3703,
+      "title": "perf(ledger): stage Dijkstra block transactions as pointers",
+      "url": "https://github.com/blinklabs-io/gouroboros/pull/3703",
+      "state": "open",
+      "date": "2026-12-29",
+      "merged": "",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/gouroboros",
+      "author": "wolf31o2",
+      "number": 3701,
+      "title": "perf(dijkstra): reuse decoded transaction body fields",
+      "url": "https://github.com/blinklabs-io/gouroboros/pull/3701",
+      "state": "merged",
+      "date": "2026-12-29",
+      "merged": "2026-12-29",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8422,
+      "title": "perf(forging): reuse Dijkstra transaction CBOR parts",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8422",
+      "state": "merged",
+      "date": "2026-12-28",
+      "merged": "2026-12-29",
+      "scope": "dijkstra"
+    },
     {
       "repo": "blinklabs-io/dingo",
       "author": "wolf31o2",
@@ -36,13 +179,24 @@ window.LEIOS_DATA = {
     },
     {
       "repo": "blinklabs-io/gouroboros",
+      "author": "arepala-uml",
+      "number": 3697,
+      "title": "refactor(ledger): remove reflect nil checks from Dijkstra and Conway rules",
+      "url": "https://github.com/blinklabs-io/gouroboros/pull/3697",
+      "state": "merged",
+      "date": "2026-12-28",
+      "merged": "2026-12-29",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/gouroboros",
       "author": "wolf31o2",
       "number": 3694,
       "title": "fix(dijkstra): reject indefinite-length byte strings",
       "url": "https://github.com/blinklabs-io/gouroboros/pull/3694",
-      "state": "open",
+      "state": "merged",
       "date": "2026-12-28",
-      "merged": "",
+      "merged": "2026-12-29",
       "scope": "dijkstra"
     },
     {
