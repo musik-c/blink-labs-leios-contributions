@@ -1,15 +1,125 @@
 window.LEIOS_DATA = {
-  "snapshotDate": "2026-12-30",
+  "snapshotDate": "2026-12-31",
   "items": [
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8620,
+      "title": "perf(forging): bound prepared Leios result capacity",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8620",
+      "state": "open",
+      "date": "2026-12-31",
+      "merged": "",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "arepala-uml",
+      "number": 8616,
+      "title": "fix(ogmios): report all-inputs-spent with code 3173 in Dijkstra",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8616",
+      "state": "merged",
+      "date": "2026-12-31",
+      "merged": "2026-12-31",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "arepala-uml",
+      "number": 8604,
+      "title": "fix(ogmios): add the Dijkstra protocol parameters Ogmios reports",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8604",
+      "state": "merged",
+      "date": "2026-12-31",
+      "merged": "2026-12-31",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8602,
+      "title": "fix(leios): restore Preview parameters and v16 peer compatibility",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8602",
+      "state": "merged",
+      "date": "2026-12-31",
+      "merged": "2026-12-31",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "arepala-uml",
+      "number": 8582,
+      "title": "fix(ogmios): write the Dijkstra Leios header fields as Ogmios does",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8582",
+      "state": "merged",
+      "date": "2026-12-31",
+      "merged": "2026-12-31",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "arepala-uml",
+      "number": 8580,
+      "title": "fix(ogmios): encode a pool registration's Leios key as blsKey",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8580",
+      "state": "merged",
+      "date": "2026-12-31",
+      "merged": "2026-12-31",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wcatz",
+      "number": 8579,
+      "title": "fix(ledger): defer unapplied fork ancestors and validate fork Leios EBs",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8579",
+      "state": "merged",
+      "date": "2026-12-31",
+      "merged": "2026-12-31",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wcatz",
+      "number": 8578,
+      "title": "fix(ledger): rehydrate genesis-less Dijkstra protocol parameters",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8578",
+      "state": "open",
+      "date": "2026-12-31",
+      "merged": "",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/dingo-operator",
+      "author": "wcatz",
+      "number": 317,
+      "title": "feat(pools): stage combined Leios vote key file for multi-pool producers",
+      "url": "https://github.com/blinklabs-io/dingo-operator/pull/317",
+      "state": "merged",
+      "date": "2026-12-31",
+      "merged": "2026-12-31",
+      "scope": "leios"
+    },
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "cryptodj413",
+      "number": 8570,
+      "title": "fix: oversized peer tx, client mempool wait, typed Dijkstra failures, guarding redeemers, nine-field pool params",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8570",
+      "state": "merged",
+      "date": "2026-12-30",
+      "merged": "2026-12-31",
+      "scope": "dijkstra"
+    },
     {
       "repo": "blinklabs-io/dingo",
       "author": "wcatz",
       "number": 8536,
       "title": "fix(ledger): use pre-POOLUPDATE reward accounts in Dijkstra",
       "url": "https://github.com/blinklabs-io/dingo/pull/8536",
-      "state": "open",
+      "state": "merged",
       "date": "2026-12-30",
-      "merged": "",
+      "merged": "2026-12-31",
       "scope": "dijkstra"
     },
     {
@@ -18,9 +128,9 @@ window.LEIOS_DATA = {
       "number": 8529,
       "title": "fix(leios): hold early peer votes and dedup connection sends",
       "url": "https://github.com/blinklabs-io/dingo/pull/8529",
-      "state": "open",
+      "state": "merged",
       "date": "2026-12-30",
-      "merged": "",
+      "merged": "2026-12-31",
       "scope": "leios"
     },
     {
@@ -58,13 +168,24 @@ window.LEIOS_DATA = {
     },
     {
       "repo": "blinklabs-io/gouroboros",
+      "author": "cryptodj413",
+      "number": 3724,
+      "title": "fix(ledger): detect Dijkstra transactions without Dijkstra-only body fields",
+      "url": "https://github.com/blinklabs-io/gouroboros/pull/3724",
+      "state": "merged",
+      "date": "2026-12-30",
+      "merged": "2026-12-30",
+      "scope": "dijkstra"
+    },
+    {
+      "repo": "blinklabs-io/gouroboros",
       "author": "wolf31o2",
       "number": 3716,
       "title": "perf(ledger): decode Dijkstra block transactions in bounded chunks",
       "url": "https://github.com/blinklabs-io/gouroboros/pull/3716",
-      "state": "open",
+      "state": "merged",
       "date": "2026-12-30",
-      "merged": "",
+      "merged": "2026-12-30",
       "scope": "dijkstra"
     },
     {
