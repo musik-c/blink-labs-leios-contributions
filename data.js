@@ -1,15 +1,26 @@
 window.LEIOS_DATA = {
-  "snapshotDate": "2026-12-31",
+  "snapshotDate": "2027-01-01",
   "items": [
+    {
+      "repo": "blinklabs-io/dingo",
+      "author": "wolf31o2",
+      "number": 8650,
+      "title": "fix(ouroboros): stop Leios requests to v16 peers that reject them",
+      "url": "https://github.com/blinklabs-io/dingo/pull/8650",
+      "state": "open",
+      "date": "2027-01-01",
+      "merged": "",
+      "scope": "leios"
+    },
     {
       "repo": "blinklabs-io/dingo",
       "author": "wolf31o2",
       "number": 8620,
       "title": "perf(forging): bound prepared Leios result capacity",
       "url": "https://github.com/blinklabs-io/dingo/pull/8620",
-      "state": "open",
+      "state": "merged",
       "date": "2026-12-31",
-      "merged": "",
+      "merged": "2026-12-31",
       "scope": "leios"
     },
     {
@@ -139,9 +150,9 @@ window.LEIOS_DATA = {
       "number": 8527,
       "title": "fix: harden Plutus V4 guard overlap and Leios EB backfill",
       "url": "https://github.com/blinklabs-io/dingo/pull/8527",
-      "state": "open",
+      "state": "merged",
       "date": "2026-12-30",
-      "merged": "",
+      "merged": "2026-12-31",
       "scope": "leios"
     },
     {
